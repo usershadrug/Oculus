@@ -1,0 +1,126 @@
+test_command_and_abort (test_app.AppTests.test_command_and_abort) ... ok
+test_plan_validation (test_app.AppTests.test_plan_validation) ... ok
+test_real_x11_input (test_app.AppTests.test_real_x11_input) ... skipped 'needs disposable X server'
+test_settings_permissions (test_app.AppTests.test_settings_permissions) ... ok
+test_slow_capture_stop_keeps_worker_alive (test_app.AppTests.test_slow_capture_stop_keeps_worker_alive) ... [00:27:11] Мышь: pynput недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — триггеры только таймер и смена окна
+[00:27:11] Глобальный Ctrl+Shift+Q недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — работает, когда окно в фокусе
+[00:27:11] Глобальный чат недоступен: this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di
+[00:27:11] Захват: test-screen
+ok
+test_ui_auto_stop_restart_plan (test_app.AppTests.test_ui_auto_stop_restart_plan) ... [00:27:12] Мышь: pynput недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — триггеры только таймер и смена окна
+[00:27:12] Глобальный Ctrl+Shift+Q недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — работает, когда окно в фокусе
+[00:27:12] Глобальный чат недоступен: this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di
+[00:27:12] Захват: test-screen
+[00:27:14] Захват: test-screen
+ok
+test_vision_http (test_app.AppTests.test_vision_http) ... ok
+test_command_and_abort (test_app.GeminiTests.test_command_and_abort) ... ok
+test_gemini_blocked_empty_and_truncated (test_app.GeminiTests.test_gemini_blocked_empty_and_truncated) ... ok
+test_plan_validation (test_app.GeminiTests.test_plan_validation) ... ok
+test_real_x11_input (test_app.GeminiTests.test_real_x11_input) ... skipped 'needs disposable X server'
+test_separate_profiles_and_gemini_key_only (test_app.GeminiTests.test_separate_profiles_and_gemini_key_only) ... ok
+test_settings_permissions (test_app.GeminiTests.test_settings_permissions) ... ok
+test_slow_capture_stop_keeps_worker_alive (test_app.GeminiTests.test_slow_capture_stop_keeps_worker_alive) ... [00:27:16] Мышь: pynput недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — триггеры только таймер и смена окна
+[00:27:16] Глобальный Ctrl+Shift+Q недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — работает, когда окно в фокусе
+[00:27:16] Глобальный чат недоступен: this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di
+[00:27:17] Захват: test-screen
+ok
+test_ui_auto_stop_restart_plan (test_app.GeminiTests.test_ui_auto_stop_restart_plan) ... [00:27:17] Мышь: pynput недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — триггеры только таймер и смена окна
+[00:27:17] Глобальный Ctrl+Shift+Q недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — работает, когда окно в фокусе
+[00:27:17] Глобальный чат недоступен: this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di
+[00:27:17] Захват: test-screen
+[00:27:20] Захват: test-screen
+ok
+test_vision_http (test_app.GeminiTests.test_vision_http) ... ok
+test_denied_frame_is_never_published (test_capture_pipeline.PipelineTests.test_denied_frame_is_never_published) ... [00:27:21] Захват: synthetic
+ok
+test_emergency_stop_never_starts_final_api_requests (test_capture_pipeline.PipelineTests.test_emergency_stop_never_starts_final_api_requests) ... [00:27:21] Мышь: pynput недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — триггеры только таймер и смена окна
+[00:27:21] Глобальный Ctrl+Shift+Q недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — работает, когда окно в фокусе
+[00:27:21] Глобальный чат недоступен: this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di
+[00:27:21] Захват: synthetic
+[00:27:21] Аварийная остановка (Ctrl+Shift+Q)
+ok
+test_notifications_wait_until_input_pause (test_capture_pipeline.PipelineTests.test_notifications_wait_until_input_pause) ... [00:27:22] Мышь: pynput недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — триггеры только таймер и смена окна
+[00:27:22] Глобальный Ctrl+Shift+Q недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — работает, когда окно в фокусе
+[00:27:22] Глобальный чат недоступен: this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di
+ok
+test_stop_saves_report_and_viewer_seeks (test_capture_pipeline.PipelineTests.test_stop_saves_report_and_viewer_seeks) ... [00:27:22] Мышь: pynput недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — триггеры только таймер и смена окна
+[00:27:22] Глобальный Ctrl+Shift+Q недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — работает, когда окно в фокусе
+[00:27:22] Глобальный чат недоступен: this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di
+[00:27:22] Захват: synthetic
+ok
+test_switch_during_capture_is_discarded (test_capture_pipeline.PipelineTests.test_switch_during_capture_is_discarded) ... [00:27:23] Захват: synthetic
+ok
+test_zen_has_no_background_analysis_or_hints (test_capture_pipeline.PipelineTests.test_zen_has_no_background_analysis_or_hints) ... [00:27:23] Мышь: pynput недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — триггеры только таймер и смена окна
+[00:27:23] Глобальный Ctrl+Shift+Q недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — работает, когда окно в фокусе
+[00:27:23] Глобальный чат недоступен: this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di
+ok
+test_observation_validation (test_features.AnalyticsTests.test_observation_validation) ... ok
+test_reading_is_not_fake_productivity (test_features.AnalyticsTests.test_reading_is_not_fake_productivity) ... ok
+test_related_workflows_and_rabbit_holes (test_features.AnalyticsTests.test_related_workflows_and_rabbit_holes) ... ok
+test_report_omits_failed_commands_and_keeps_formulas (test_features.AnalyticsTests.test_report_omits_failed_commands_and_keeps_formulas) ... ok
+test_resolved_early_stuck_remains_in_report (test_features.AnalyticsTests.test_resolved_early_stuck_remains_in_report) ... ok
+test_routine_six_cycles_not_five (test_features.AnalyticsTests.test_routine_six_cycles_not_five) ... ok
+test_stuck_requires_duration_switches_and_no_progress (test_features.AnalyticsTests.test_stuck_requires_duration_switches_and_no_progress) ... ok
+test_buffer_expiration_and_memory_cap (test_features.ContextTests.test_buffer_expiration_and_memory_cap) ... ok
+test_phash_dedup_force_and_heartbeat (test_features.ContextTests.test_phash_dedup_force_and_heartbeat) ... ok
+test_privacy_case_insensitive_wildcards_and_fail_closed (test_features.ContextTests.test_privacy_case_insensitive_wildcards_and_fail_closed) ... ok
+test_migration_sessions_metadata_and_restorer (test_features.DatabaseTests.test_migration_sessions_metadata_and_restorer) ... ok
+test_local_loader_requires_cached_files (test_features.OfflineTests.test_local_loader_requires_cached_files) ... [00:27:23] Qwen-VL: загружаю /missing-or-cached через transformers (первый раз может занять несколько минут)…
+ok
+test_offline_blocks_http_and_autodetection (test_features.OfflineTests.test_offline_blocks_http_and_autodetection) ... ok
+test_busy_tracks_priority_request_even_without_main_lock (test_model_response.ResponseTests.test_busy_tracks_priority_request_even_without_main_lock) ... ok
+test_cancelled_request_is_not_sent (test_model_response.ResponseTests.test_cancelled_request_is_not_sent) ... ok
+test_content_blocks (test_model_response.ResponseTests.test_content_blocks) ... ok
+test_empty_whitespace_and_missing_choices_are_errors (test_model_response.ResponseTests.test_empty_whitespace_and_missing_choices_are_errors) ... ok
+test_explicit_cloud_question_does_not_wait_for_background_lock (test_model_response.ResponseTests.test_explicit_cloud_question_does_not_wait_for_background_lock) ... ok
+test_fenced_one_line_and_multiline_code_are_preserved (test_model_response.ResponseTests.test_fenced_one_line_and_multiline_code_are_preserved) ... ok
+test_generate_never_returns_blank_even_for_mock_backend (test_model_response.ResponseTests.test_generate_never_returns_blank_even_for_mock_backend) ... ok
+test_http_content_blocks_and_empty_response (test_model_response.ResponseTests.test_http_content_blocks_and_empty_response) ... ok
+test_length_partial_answer_is_marked (test_model_response.ResponseTests.test_length_partial_answer_is_marked) ... ok
+test_local_inference_never_bypasses_busy_model (test_model_response.ResponseTests.test_local_inference_never_bypasses_busy_model) ... ok
+test_openrouter_does_not_silently_use_fallback_models (test_model_response.ResponseTests.test_openrouter_does_not_silently_use_fallback_models) ... ok
+test_overall_deadline_with_slow_chunks (test_model_response.ResponseTests.test_overall_deadline_with_slow_chunks) ... ok
+test_plain_answer (test_model_response.ResponseTests.test_plain_answer) ... ok
+test_reasoning_only_is_not_an_answer (test_model_response.ResponseTests.test_reasoning_only_is_not_an_answer) ... ok
+test_refusals_and_provider_error_are_not_echoed (test_model_response.ResponseTests.test_refusals_and_provider_error_are_not_echoed) ... ok
+test_think_tags_are_removed (test_model_response.ResponseTests.test_think_tags_are_removed) ... ok
+test_xml_tags_in_code_are_not_removed (test_model_response.ResponseTests.test_xml_tags_in_code_are_not_removed) ... ok
+test_blank_bubble_has_actionable_error (test_ui_v09.UITests.test_blank_bubble_has_actionable_error) ... [00:27:25] Мышь: pynput недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — триггеры только таймер и смена окна
+[00:27:25] Глобальный Ctrl+Shift+Q недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — работает, когда окно в фокусе
+[00:27:25] Глобальный чат недоступен: this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di
+ok
+test_design_config_sanitization (test_ui_v09.UITests.test_design_config_sanitization) ... [00:27:25] Мышь: pynput недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — триггеры только таймер и смена окна
+[00:27:25] Глобальный Ctrl+Shift+Q недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — работает, когда окно в фокусе
+[00:27:25] Глобальный чат недоступен: this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di
+ok
+test_goal_button_sets_and_removes_optional_goal (test_ui_v09.UITests.test_goal_button_sets_and_removes_optional_goal) ... [00:27:25] Мышь: pynput недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — триггеры только таймер и смена окна
+[00:27:25] Глобальный Ctrl+Shift+Q недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — работает, когда окно в фокусе
+[00:27:25] Глобальный чат недоступен: this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di
+ok
+test_locked_ai_settings_preserve_original_private_settings (test_ui_v09.UITests.test_locked_ai_settings_preserve_original_private_settings) ... [00:27:26] Мышь: pynput недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — триггеры только таймер и смена окна
+[00:27:26] Глобальный Ctrl+Shift+Q недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — работает, когда окно в фокусе
+[00:27:26] Глобальный чат недоступен: this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di
+ok
+test_recording_without_goal (test_ui_v09.UITests.test_recording_without_goal) ... [00:27:26] Мышь: pynput недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — триггеры только таймер и смена окна
+[00:27:26] Глобальный Ctrl+Shift+Q недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — работает, когда окно в фокусе
+[00:27:26] Глобальный чат недоступен: this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di
+[00:27:26] Захват: base
+ok
+test_removed_dashboard_controls_and_settings_icon (test_ui_v09.UITests.test_removed_dashboard_controls_and_settings_icon) ... [00:27:27] Мышь: pynput недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — триггеры только таймер и смена окна
+[00:27:27] Глобальный Ctrl+Shift+Q недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — работает, когда окно в фокусе
+[00:27:27] Глобальный чат недоступен: this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di
+ok
+test_tabs_and_design_fps_save_without_api (test_ui_v09.UITests.test_tabs_and_design_fps_save_without_api) ... [00:27:27] Мышь: pynput недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — триггеры только таймер и смена окна
+[00:27:27] Глобальный Ctrl+Shift+Q недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — работает, когда окно в фокусе
+[00:27:27] Глобальный чат недоступен: this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di
+ok
+test_watchdog_updates_instead_of_leaving_blank_or_waiting_forever (test_ui_v09.UITests.test_watchdog_updates_instead_of_leaving_blank_or_waiting_forever) ... [00:27:28] Мышь: pynput недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — триггеры только таймер и смена окна
+[00:27:28] Глобальный Ctrl+Shift+Q недоступен (this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di) — работает, когда окно в фокусе
+[00:27:28] Глобальный чат недоступен: this platform is not supported: ('failed to acquire X connection: Bad display name ""', Di
+ok
+
+----------------------------------------------------------------------
+Ran 60 tests in 18.128s
+
+OK (skipped=2)

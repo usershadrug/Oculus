@@ -1,0 +1,4 @@
+# Локальный Qwen-VL: объём RAM/VRAM и скорость зависят от весов, числа кадров, dtype и оборудования.
+transformers>=4.49
+torch>=2.2
+accelerate>=0.30
