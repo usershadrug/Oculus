@@ -1,36 +1,43 @@
 <div align="center">
-  <img src="assets/brand/oculus-icon-256.png" alt="Oculus Logo" width="104" height="104" />
 
-  <h1>Oculus</h1>
+<img src="assets/brand/oculus-icon-256.png" alt="Oculus Logo" width="112" height="112" />
 
-  <p>
-    <strong>Desktop AI assistant that sees your screen, remembers sessions, and protects you in real time.</strong>
-  </p>
+<h1>Oculus</h1>
 
-  <p>
-    <a href="#-installation">
-      <img src="https://img.shields.io/badge/%E2%AC%87%20%20Download%20Oculus-161b22?style=flat&labelColor=161b22" alt="Download Oculus" height="28" />
-    </a>
-    &nbsp;
-    <a href="#-features">
-      <img src="https://img.shields.io/badge/%E2%97%89%20%20Features-1f242d?style=flat&labelColor=1f242d" alt="Features" height="28" />
-    </a>
-    &nbsp;
-    <a href="#-architecture">
-      <img src="https://img.shields.io/badge/%E2%97%88%20%20Architecture-1f242d?style=flat&labelColor=1f242d" alt="Architecture" height="28" />
-    </a>
-    &nbsp;
-    <a href="https://github.com/usershadrug/Oculus/releases">
-      <img src="https://img.shields.io/badge/%E2%9C%A6%20%20Releases-1f242d?style=flat&labelColor=1f242d" alt="Releases" height="28" />
-    </a>
-  </p>
+<p><strong>Desktop AI assistant that sees your screen, remembers sessions, and protects you in real time.</strong></p>
 
-  <p>
-    <img src="https://img.shields.io/badge/Python-3.10+-21262d?style=flat&logo=python&logoColor=dce4f2" alt="Python 3.10+" />
-    <img src="https://img.shields.io/badge/UI-PySide6-21262d?style=flat&logo=qt&logoColor=dce4f2" alt="PySide6" />
-    <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-21262d?style=flat" alt="Windows & Linux" />
-    <img src="https://img.shields.io/badge/License-MIT-21262d?style=flat" alt="MIT License" />
-  </p>
+<p>
+  <a href="https://github.com/usershadrug/Oculus/archive/refs/heads/main.zip">
+    <img src="https://img.shields.io/badge/%E2%86%93%20%20Download%20Oculus-f0f6fc?style=for-the-badge&logoColor=0d1117" height="34" alt="Download Oculus" />
+  </a>
+  &nbsp;
+  <a href="#-features">
+    <img src="https://img.shields.io/badge/%E2%97%89%20%20Features-161b22?style=for-the-badge" height="34" alt="Features" />
+  </a>
+  &nbsp;
+  <a href="#-architecture">
+    <img src="https://img.shields.io/badge/%E2%97%88%20%20Architecture-161b22?style=for-the-badge" height="34" alt="Architecture" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/usershadrug/Oculus/releases">
+    <img src="https://img.shields.io/badge/%E2%9C%A6%20%20Releases-161b22?style=for-the-badge" height="34" alt="Releases" />
+  </a>
+</p>
+
+<br />
+
+<p>
+  <img src="https://cdn.simpleicons.org/python/dce4f2" height="20" alt="Python" title="Python 3.10+" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/qt/dce4f2" height="20" alt="PySide6 / Qt" title="PySide6 (Qt)" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/sqlite/dce4f2" height="20" alt="SQLite" title="SQLite" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/windows/dce4f2" height="20" alt="Windows" title="Windows" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/linux/dce4f2" height="20" alt="Linux" title="Linux" />
+</p>
+
 </div>
 
 ---
@@ -69,9 +76,11 @@ Connect your preferred cloud provider with a single API key, or run **100% offli
 
 ## ↓ Installation
 
-### Windows (One-Click)
+### Direct Download
 
-Download the release and run the installer:
+Click **[Download Oculus](https://github.com/usershadrug/Oculus/archive/refs/heads/main.zip)**, extract the archive, and run the installer for your OS:
+
+### Windows (One-Click)
 
 ```bat
 .\Install_Oculus.bat
@@ -138,5 +147,5 @@ Oculus/
 ---
 
 <div align="center">
-  <sub>Built for Windows & Linux · Open Source · <a href="https://github.com/usershadrug/Oculus">github.com/usershadrug/Oculus</a></sub>
+  <sub>Built with ✦ Open Source · <a href="https://github.com/usershadrug/Oculus">github.com/usershadrug/Oculus</a></sub>
 </div>
