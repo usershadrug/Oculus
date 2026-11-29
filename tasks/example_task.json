@@ -1,0 +1,26 @@
+{
+  "name": "Пример: напечатать приветствие",
+  "description": "Безопасный пример. Перед запуском поставьте курсор в текстовое поле (например, в редактор). Действия: click {x,y,button?,clicks?}, move {x,y}, scroll {amount}, type {text}, key {key}, hotkey {keys}, wait {seconds}.",
+  "steps": [
+    {
+      "action": "wait",
+      "seconds": 2
+    },
+    {
+      "action": "type",
+      "text": "Привет от AI Screen Agent!"
+    },
+    {
+      "action": "key",
+      "key": "enter"
+    }
+  ],
+  "goal": "Подготовить и проверить пример ввода текста в тестовом редакторе",
+  "success_criteria": [
+    "Текст введён в нужное окно и проверен пользователем"
+  ],
+  "allowed_research": [
+    "Документация используемого редактора",
+    "Примеры горячих клавиш"
+  ]
+}
